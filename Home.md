@@ -1,11 +1,7 @@
 Welcome to the LightningStorage wiki!
 
+[How to setup](https://github.com/JavaFactoryDev/LightningStorage/wiki/How-to-setup)
 
-TODO
-How to setup Maven -> Readme
+[Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki/Usage)
 
-Yaml Usage
-
-Json Usage
-
-Examples
+Examples(Comming soon)
