@@ -1,1 +1,0 @@
-Work for efficient with LightningStorage
