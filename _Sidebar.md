@@ -1,1 +1,1 @@
-e
+Work for efficient with LightningStorage
