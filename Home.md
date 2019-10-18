@@ -4,4 +4,4 @@ Welcome to the LightningStorage wiki!
 
 [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki/Usage)
 
-Examples(Comming soon)
+Examples(Coming soon)
