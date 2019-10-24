@@ -1,9 +1,9 @@
 1. Place this in your repository-section: 
->Example Pom: https://pastebin.com/eiyRZYyi 
 
 ```xml
+    <!-- TheWarKing Repo -->
     <repository>
-        <id>TheWarKing-Public-Storage</id>
+        <id>thewarking-public</id>
         <url>http://thewarking.de:8081/repository/Storage/</url>
     </repository>
 ```       
@@ -15,8 +15,8 @@
 
     <dependency>
             <groupId>de.leonhard</groupId>
-            <artifactId>LightningStorage</artifactId>
-            <version>1.0</version>
+            <artifactId>lightningstorage</artifactId>
+            <version>2.5</version>
             <scope>compile</scope>
     </dependency>
 ```       
@@ -30,7 +30,7 @@ The relocation is optional but heavily recommended.
 <plugin>
 	<groupId>org.apache.maven.plugins</groupId>
 	<artifactId>maven-shade-plugin</artifactId>
-	<version>3.1.0</version>
+	<version>3.2.1</version>
 	<executions>
 		<execution>
 			<phase>package</phase>
@@ -40,13 +40,13 @@ The relocation is optional but heavily recommended.
 		</execution>
 	</executions>
 	<configuration>
-		<createDependencyReducedPom>false</createDependencyReducedPom>
 		<relocations>
 			<relocation>
 				<pattern>de.leonhard</pattern>
 				<shadedPattern>yourpackage.yourname.storage</shadedPattern>
 			</relocation>
 		</relocations>
+		<createDependencyReducedPom>false</createDependencyReducedPom>
 	</configuration>
 </plugin>
 ```       
