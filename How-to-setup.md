@@ -1,10 +1,12 @@
+# Setup
+
 1. Place this in your repository-section: 
 
 ```xml
   <!-- TheWarKing Repo -->
   <repository>
-    <id>thewarking-public</id>
-    <url>http://thewarking.de:8081/repository/Storage/</url>
+     <id>thewarking-public</id>
+     <url>http://thewarking.de:8081/repository/Storage/</url>
   </repository>
 ```       
 
@@ -40,7 +42,7 @@ The relocation is optional but heavily recommended.
       </goals>
     </execution>
   </executions>
-  <configuration>
+    <configuration>
     <relocations>
       <relocation>
         <pattern>de.leonhard</pattern>
