@@ -2,6 +2,7 @@
 
 ## Introduction
  LightningFile is a File-Type developed by Zeanon and JavaFactoryDev, it aims to delivergood performance, while being very readable for humans and easy to utilize.
+ <br>To get Syntax Highlighting for it in Notepad++ just import the custom language located in the libs folder in the Project.
  <br>
 
  ## Syntax
