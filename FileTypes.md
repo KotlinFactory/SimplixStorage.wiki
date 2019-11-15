@@ -1,7 +1,7 @@
 # File-Types
 
 ## Json:
-Json is quite common file type for configuration/storage files, it is rather fast, but failry hard to read as a human.
+Json is quite common file type for configuration/storage files, it is rather fast, but fairly hard to read as a human.
 <br>
 <br>
 ## Yaml
