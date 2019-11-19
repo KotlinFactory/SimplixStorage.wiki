@@ -3,11 +3,10 @@
 1. Place this in your repository-section: 
 
 ```xml
-  <!-- TheWarKing Repo -->
-  <repository>
-     <id>thewarking-public</id>
-     <url>http://thewarking.de:8081/repository/Storage/</url>
-  </repository>
+ <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
 ```       
 
 
@@ -16,12 +15,11 @@
 ```xml
 
   <!-- LightningStorage by JavaFactoryDev and Zeanon-->
-  <dependency>
-    <groupId>de.leonhard</groupId>
-    <artifactId>lightningstorage</artifactId>
-    <version>2.5</version>
-    <scope>compile</scope>
-  </dependency>
+<dependency>
+    <groupId>com.github.JavaFactoryDev</groupId>
+    <artifactId>LightningStorage</artifactId>
+    <version>3.0-Beta-1</version>
+</dependency>
 ```       
     
 
@@ -31,25 +29,25 @@ The relocation is optional but heavily recommended.
 
 ```xml
 <plugin>
-  <groupId>org.apache.maven.plugins</groupId>
-  <artifactId>maven-shade-plugin</artifactId>
-  <version>3.2.1</version>
-  <executions>
-    <execution>
-      <phase>package</phase>
-      <goals>
-        <goal>shade</goal>
-      </goals>
-    </execution>
-  </executions>
-    <configuration>
-    <relocations>
-      <relocation>
-        <pattern>de.leonhard</pattern>
-        <shadedPattern>yourpackage.yourname.storage</shadedPattern>
-      </relocation>
-    </relocations>
-    <createDependencyReducedPom>false</createDependencyReducedPom>
-  </configuration>
+     <groupId>org.apache.maven.plugins</groupId>
+     <artifactId>maven-shade-plugin</artifactId>
+     <version>3.2.1</version>
+     <executions>
+       <execution>
+         <phase>package</phase>
+         <goals>
+           <goal>shade</goal>
+         </goals>
+       </execution>
+   </executions>
+     <configuration>
+       <relocations>
+         <relocation>
+           <pattern>de.leonhard</pattern>
+           <shadedPattern>yourpackage.yourname.storage</shadedPattern>
+         </relocation>
+       </relocations>
+     <createDependencyReducedPom>false</createDependencyReducedPom>
+   </configuration>
 </plugin>
 ```       
