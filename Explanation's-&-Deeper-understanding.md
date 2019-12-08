@@ -14,6 +14,6 @@ DataType.STANDARD uses a bit less RAM for caching the Data, but on the other Han
 <br>ReloadSetting.AUTOMATIC means that it will reload the File everytime you access it.
 <br>ReloadSetting.INTELLIGENT means that it will only reload when the FileContent has changed since the last access.
 
-#### Defaults:
+#### Defaults
 The default Settings for normal Files are ConfigSetting.SKIP_COMMENTS, ReloadSetting.INTELLIGENT and DataType.AUTOMATIC DataType.AUTOMATIC means the way it's stored depends on the ReloadSetting(SKIP_COMMENTS uses STANDARD[non sorted] and PRESERVE_COMMENTS uses SORTED)
 For the Config versions the default is ConfigSetting.PRESERVE_COMMENTS.
