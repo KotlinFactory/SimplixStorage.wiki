@@ -1,6 +1,7 @@
 
 - [Getting started](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
 - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki)<br>
+- [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes)
 - [Advanced-Stuff](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
   - [Time-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
   - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
