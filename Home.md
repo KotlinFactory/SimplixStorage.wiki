@@ -10,7 +10,7 @@ how to use **LightningStorage** to improve the way you store data.
 >
 > Learn basic stuff:
 > - [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes) (Which filetypes are supported. When to use which one?) <br>
-> - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki) (Generic usage for all filetypes.) <br>
+> - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki/usage) (Generic usage for all filetypes.) <br>
 >
 > More advanced stuff:
 > - [Serializable's](https://github.com/JavaFactoryDev/LightningStorage/wiki/Serializables) (How to register serilizables)<br>
