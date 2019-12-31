@@ -5,5 +5,5 @@
 - Advanced-Stuff <br>
   - [Serializable's](https://github.com/JavaFactoryDev/LightningStorage/wiki/Serializables)<br>
   - [Time-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
-  - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
+  - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki/Performance-Saver) <br>
   - [Internal Explanation](https://github.com/JavaFactoryDev/LightningStorage/wiki/Explanation's-&-Deeper-understanding) <br>
