@@ -14,8 +14,8 @@ how to use **LightningStorage** to improve the way you store data.
 >
 > More advanced stuff:
 > - [Serializable's](https://github.com/JavaFactoryDev/LightningStorage/wiki/Serializables) (How to register serilizables)<br>
-> - [Time-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) (Read 5 minutes to save hours of time & tons of boilerplate code.) <br>
-> - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) (Maximum performance for your application!) <br>
+> - [Time-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki/Time-Saver) (Read 5 minutes to save hours of time & tons of boilerplate code.) <br>
+> - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki/Performance-Saver) (Maximum performance for your application!) <br>
 > - [Internal Explanation](https://github.com/JavaFactoryDev/LightningStorage/wiki/Explanation's-&-Deeper-understanding)(Learning always helps;) ) <br>
 
 ### Setting up:
