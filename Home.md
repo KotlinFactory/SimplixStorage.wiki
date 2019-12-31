@@ -1,23 +1,30 @@
-<br>
 Welcome to the LightningStorage wiki!
 
 This is the official wiki to learn everything about this powerful library.
-Learning basic stuff:
+The Wiki is designed to make it as easy as possible for you to learn
+how to use **LightningStorage** to improve the way you store data.
 <br>
 
-- [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes) <br>
-- [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
-<br>
+### Table of contents:
+> - Setting up (covered here)
+>
+> Learn basic stuff:
+> - [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes) <br>
+> - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
+>
+> More advanced stuff:
+> - [Serializable's](https://github.com/JavaFactoryDev/LightningStorage/wiki/Serializables)<br>
+> - [Time-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
+> - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
+> - [Internal Explanation](https://github.com/JavaFactoryDev/LightningStorage/wiki/Explanation's-&-Deeper-understanding) <br>
 
+### Setting up:
 **You can check out the latest builds [here](https://jitpack.io/#javafactorydev/lightningstorage):** 
 <br>
 <br>
 ![](https://www.bilder-upload.eu/upload/c3d3e3-1577809880.png)
 
 <br>
-<br>
-
-**Maven-Setup**
 
 1. Place this in your repository-section: 
 
