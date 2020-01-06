@@ -43,7 +43,7 @@ how to use **LightningStorage** to improve the way you store data.
 <dependency>
   <groupId>com.github.JavaFactoryDev</groupId>
   <artifactId>LightningStorage</artifactId>
-  <version>3.0.0</version>
+  <version>3.0.1</version>
 </dependency>
 ```       
     
