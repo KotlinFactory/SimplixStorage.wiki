@@ -19,7 +19,7 @@ how to use **LightningStorage** to improve the way you store data.
 > - [Internal Explanation](https://github.com/JavaFactoryDev/LightningStorage/wiki/Explanation's-&-Deeper-understanding)(Learning always helps;) ) <br>
 
 ### Setting up:
-**You can check out the latest builds [here](https://jitpack.io/#javafactorydev/lightningstorage):** 
+**You can check out the latest builds [here](https://github.com/JavaFactoryDev/LightningStorage/releases):** 
 <br>
 <br>
 ![](https://www.bilder-upload.eu/upload/c3d3e3-1577809880.png)
