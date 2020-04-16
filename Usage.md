@@ -13,15 +13,16 @@ new FILETYPE-HERE(FILETYPE) //Copy-constructor
 new FILETYPE-HERE(NAME, PATH, INPUTSTREAM)
 ```
 
-![](https://www.bilder-upload.eu/upload/d97bc4-1577812106.png)
+![](https://i.ibb.co/c60ppZs/LS-2.png)
 
 ### Usage:
 #### Basic-Operations:
-![Basic operations](https://www.bilder-upload.eu/upload/0f9967-1577814849.png)
+![Basic operations](
+)
 #### Getting values out of our file.
-![Getters](https://www.bilder-upload.eu/upload/32b1e5-1577815225.png)
+![Getters](https://i.ibb.co/yFDZ5Sz/Bildschirmfoto-2020-04-16-um-09-38-26.png)
 #### More advanced getters:
-![More advanced operations](https://www.bilder-upload.eu/upload/de1bea-1577815331.png)
+![More advanced operations](https://ibb.co/BrYN708)
 #### IO-Stuff:
 ![](https://www.bilder-upload.eu/upload/974932-1577815549.png)
 #### Misc-Operations:
