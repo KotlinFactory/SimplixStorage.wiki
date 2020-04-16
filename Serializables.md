@@ -12,4 +12,4 @@ getSerializable(KEY, CLASS)
 ```
 <br>
 
-![](https://www.bilder-upload.eu/upload/dbba28-1577816307.png)
+![](https://i.ibb.co/yFDZ5Sz/Bildschirmfoto-2020-04-16-um-09-38-26.png)
