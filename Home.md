@@ -1,32 +1,32 @@
-Welcome to the LightningStorage wiki!
+Welcome to the SimplixStorage wiki!
 
 This is the official wiki to learn everything about this powerful library.
 The Wiki is designed to make it as easy as possible for you to learn
-how to use **LightningStorage** to improve the way you store data.
+how to use **SimplixStorage** to improve the way you store data.
 <br>
 
 ### Table of contents:
 > - Setting up (covered here)
 >
 > Learn basic stuff:
-> - [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes) (Which filetypes are supported. When to use which one?) <br>
-> - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki/usage) (Generic usage for all filetypes.) <br>
+> - [FileTypes](https://github.com/Simplix-Softworks/SimplixStorage/wiki/FileTypes) (Which filetypes are supported. When to use which one?) <br>
+> - [Usage](https://github.com/Simplix-Softworks/SimplixStorage/wiki/usage) (Generic usage for all filetypes.) <br>
 >
 > More advanced stuff:
-> - [Serializable's](https://github.com/JavaFactoryDev/LightningStorage/wiki/Serializables) (How to register serilizables)<br>
-> - [Time-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki/Time-Saver) (Read 5 minutes to save hours of time & tons of boilerplate code.) <br>
-> - [Performance-Saver](https://github.com/JavaFactoryDev/LightningStorage/wiki/Performance-Saver) (Maximum performance for your application!) <br>
-> - [Internal Explanation](https://github.com/JavaFactoryDev/LightningStorage/wiki/Explanation's-&-Deeper-understanding)(Learning always helps;) ) <br>
+> - [Serializable's](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Serializables) (How to register serilizables)<br>
+> - [Time-Saver](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Time-Saver) (Read 5 minutes to save hours of time & tons of boilerplate code.) <br>
+> - [Performance-Saver](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Performance-Saver) (Maximum performance for your application!) <br>
+> - [Internal Explanation](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Explanation's-&-Deeper-understanding)(Learning always helps;) ) <br>
 
 ### Setting up:
-**You can check out the latest builds [here](https://github.com/JavaFactoryDev/LightningStorage/releases):** 
+**You can check out the latest builds [here](https://github.com/Simplix-Softworks/SimplixStorage/releases):**
 <br>
 <br>
 ![](https://www.bilder-upload.eu/upload/c3d3e3-1577809880.png)
 
 <br>
 
-1. Place this in your repository-section: 
+1. Place this in your repository-section:
 
 ```xml
 <!-- JitPack-Repo -->
@@ -34,34 +34,34 @@ how to use **LightningStorage** to improve the way you store data.
   <id>jitpack.io</id>
   <url>https://jitpack.io</url>
 </repository>
-```       
+```
 
 
-2. Place this in your dependency-section: 
+2. Place this in your dependency-section:
 
 Version:
-Find the latest version of LightningStorage [here](https://jitpack.io/#javafactorydev/lightningstorage)
+Find the latest version of SimplixStorage [here](https://jitpack.io/#Simplix-Softworks/SimplixStorage)
 
 Maven:
 
 ```xml
 <dependency>
   <groupId>com.github.JavaFactoryDev</groupId>
-  <artifactId>LightningStorage</artifactId> 
-  <version>VERSION <!-- Replace me with the current version --></version> 
+  <artifactId>SimplixStorage</artifactId>
+  <version>VERSION <!-- Replace me with the current version --></version>
 </dependency>
-```       
+```
 
 Gradle:
 ```groovy
 dependencies {
-    compile 'com.github.JavaFactoryDev:LightningStorage:VERSION'/* Replace me with the current version */
+    compile 'com.github.JavaFactoryDev:SimplixStorage:VERSION'/* Replace me with the current version */
 }
 ```
 
 3. Important! Use a shade plugin to make sure that the library is shaded into your final .jar file when your
-plugin is compiled. 
-The relocation is optional but heavily recommended. (Just change 'yourpackage.yourname' to the needed values) 
+plugin is compiled.
+The relocation is optional but heavily recommended. (Just change 'yourpackage.yourname' to the needed values)
 
 ```xml
 <plugin>
@@ -86,4 +86,4 @@ The relocation is optional but heavily recommended. (Just change 'yourpackage.yo
     </relocations>
   </configuration>
 </plugin>
-```       
+```
