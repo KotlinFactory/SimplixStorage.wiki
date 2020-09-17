@@ -20,9 +20,6 @@ how to use **SimplixStorage** to improve the way you store data.
 
 ### Setting up:
 **You can check out the latest builds [here](https://github.com/Simplix-Softworks/SimplixStorage/releases):**
-<br>
-<br>
-![](https://www.bilder-upload.eu/upload/c3d3e3-1577809880.png)
 
 1. Place this in your repository-section:
 
