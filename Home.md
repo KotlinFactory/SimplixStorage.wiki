@@ -46,8 +46,8 @@ Maven:
 
 ```xml
 <dependency>
-  <groupId>com.github.JavaFactoryDev</groupId>
-  <artifactId>SimplixStorage</artifactId>
+  <groupId>com.github.simplix-softworks</groupId>
+  <artifactId>simplixstorage</artifactId>
   <version>VERSION <!-- Replace me with the current version --></version>
 </dependency>
 ```
@@ -55,7 +55,7 @@ Maven:
 Gradle:
 ```groovy
 dependencies {
-    compile 'com.github.JavaFactoryDev:SimplixStorage:VERSION'/* Replace me with the current version */
+    compile 'com.github.simplix-softworks:simplixstorage:VERSION'/* Replace me with the current version */
 }
 ```
 
