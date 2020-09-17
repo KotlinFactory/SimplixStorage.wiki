@@ -24,8 +24,6 @@ how to use **SimplixStorage** to improve the way you store data.
 <br>
 ![](https://www.bilder-upload.eu/upload/c3d3e3-1577809880.png)
 
-<br>
-
 1. Place this in your repository-section:
 
 ```xml
@@ -35,7 +33,6 @@ how to use **SimplixStorage** to improve the way you store data.
   <url>https://jitpack.io</url>
 </repository>
 ```
-
 
 2. Place this in your dependency-section:
 
@@ -59,8 +56,7 @@ dependencies {
 }
 ```
 
-3. Important! Use a shade plugin to make sure that the library is shaded into your final .jar file when your
-plugin is compiled.
+3. Important! Use a shade plugin to make sure that the library is shaded into your final .jar file when your plugin is compiled.
 The relocation is optional but heavily recommended. (Just change 'yourpackage.yourname' to the needed values)
 
 ```xml
