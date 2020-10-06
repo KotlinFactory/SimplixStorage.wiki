@@ -80,3 +80,7 @@ The relocation is optional but heavily recommended. (Just change 'yourpackage.yo
   </configuration>
 </plugin>
 ```
+
+## Questions?
+We kindly welcome your inquiries at the [issues](https://github.com/Simplix-Softworks/SimplixCore/issues) section.
+For direct help, we welcome you to our [Discord server](https://discord.gg/ZTCGJVZ).
