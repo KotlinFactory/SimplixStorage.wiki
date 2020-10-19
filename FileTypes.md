@@ -1,20 +1,8 @@
 # File-Types
 
-## Json:
-Json is quite a common file type for configuration/storage files, it is rather fast, but fairly hard to read as a human.
-<br>
-<br>
-## Yaml
-Yaml is not as fast as Json but way easier to read, which is why Most Minecraft plugins rely on it as their configuration file (mostly <code>config.yml</code>).
-<br>
-<br>
-## Toml
-Toml is a compromise between the readability of Yaml and the performance of Json, thus being a quite good way to go.
-<br>
-<br>
-## LightningFile
-LightningFile is our own implementation of a config file format. It has quite good performance (about as fast as Json) but is way more readable.
-<br>
-<br>
-## Config Versions
-Yaml has an additional Config-Version of them implemented with some additional features, like headers and footers.
+### JSON:
+JSON is quite a common file type for configuration/storage files, it is rather fast but fairly hard to read as a human.
+### YAML
+YAML is not as fast as JSON but way easier to read, which is why Most Minecraft plugins rely on it as their configuration file (mostly <code>config.yml</code>).
+### TOML
+TOML is a compromise between the readability of Yaml and the performance of JSON, thus being a quite good way to go.
