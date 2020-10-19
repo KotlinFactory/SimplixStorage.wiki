@@ -1,6 +1,6 @@
 
 - [Introduction](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
-- [Setting up](https://github.com/JavaFactoryDev/LightningStorage/wiki/Setting-Up) <br>
+- [Project setup](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Project-setup) <br>
 - [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes) <br>
 - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki/Usage) <br>
 - Advanced-Stuff <br>
