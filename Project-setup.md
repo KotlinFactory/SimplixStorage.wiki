@@ -1,5 +1,5 @@
 # Project setup:
-**You can check out the latest builds [here](https://github.com/Simplix-Softworks/SimplixStorage/releases):**
+**You can check out the latest version [here](https://github.com/Simplix-Softworks/SimplixStorage/releases):**
 
 1. Place this in your repository-section:
 
@@ -13,11 +13,7 @@
 
 2. Place this in your dependency-section:
 
-Version:
-Find the latest version of SimplixStorage [here](https://jitpack.io/#Simplix-Softworks/SimplixStorage)
-
 Maven:
-
 ```xml
 <dependency>
   <groupId>com.github.simplix-softworks</groupId>
@@ -60,7 +56,3 @@ The relocation is optional but heavily recommended. (Just change 'yourpackage.yo
   </configuration>
 </plugin>
 ```
-
-## Questions?
-We kindly welcome your inquiries at the [issues](https://github.com/Simplix-Softworks/SimplixCore/issues) section.
-For direct help, we welcome you to our [Discord server](https://discord.gg/ZTCGJVZ).
