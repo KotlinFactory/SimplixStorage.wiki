@@ -1,5 +1,5 @@
 
-- [Getting started](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
+- [Introduction](https://github.com/JavaFactoryDev/LightningStorage/wiki) <br>
 - [FileTypes](https://github.com/JavaFactoryDev/LightningStorage/wiki/FileTypes) <br>
 - [Usage](https://github.com/JavaFactoryDev/LightningStorage/wiki/Usage) <br>
 - Advanced-Stuff <br>
