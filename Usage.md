@@ -34,7 +34,7 @@ String aString = yaml.getString("Key"); // Default: ""
 int anInt = yaml.getInt("Key"); // Default: 0
 double aDouble = yaml.getDouble("Key"); // Default: 0.0
 float aFloat = yaml.getFloat("Key"); // Default: 0.0
-long key = yaml.getLong("Key"); // Default: 0.0
+long aLong = yaml.getLong("Key"); // Default: 0.0
 List<String> aStringList = yaml.getStringList("Key");// Default: ArrayList<String>()
 TimeUnit anEnum = yaml.getEnum("Key", TimeUnit.class);//Throws an LightningValidation / IllegalStateException
 ```
