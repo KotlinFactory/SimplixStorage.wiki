@@ -39,11 +39,16 @@ List<String> aStringList = yaml.getStringList("Key");// Default: ArrayList<Strin
 TimeUnit anEnum = yaml.getEnum("Key", TimeUnit.class);//Throws an LightningValidation / IllegalStateException
 ```
 
+#### Setter
+```java
+yaml.set("Key", "Value");
+yaml.setDefault("Key", "Default-Value"); // Will only be set if key is not yet present in file
+```
+
 #### More advanced getters:
 ```java
 Optional<String> optionalString = yaml.find("Key", String.class); // If a key is not present an empty optional will be returned
 String getOrDefault = yaml.getOrDefault("Key", "Default-Value");
-yaml.setDefault("Key", "Default-Value");
 String getOrSetDefault = yaml.getOrSetDefault("Key", "Default-Value-To-Be-Set-If-Not-Yet-Present");
 ```
 #### IO-Stuff:
