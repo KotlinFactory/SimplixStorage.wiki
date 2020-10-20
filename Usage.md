@@ -1,5 +1,5 @@
+# Usage
 The usage is generic for every FileType.
-
 ### Instantiation:
 
 You can either use the internal constructors of the ***FileTypes*** or the ***LightningBuilder***
@@ -12,11 +12,8 @@ new FILETYPE-HERE(NAME, PATH)
 new FILETYPE-HERE(FILETYPE) //Copy-constructor
 new FILETYPE-HERE(NAME, PATH, INPUTSTREAM)
 ```
-
-![](https://i.ibb.co/c60ppZs/LS-2.png)
-
 ### Usage:
-#### Basic-Operations:
+##### Basic-Operations:
 ![Basic operations]
  ```java
 Yaml yaml = new Yaml("Name", "Path");
@@ -32,8 +29,27 @@ Toml toml = new Toml("Name", "Path");
       .createConfig(); // Building
 ```
 #### Getting values out of our file.
-![Getters](https://i.ibb.co/yFDZ5Sz/Bildschirmfoto-2020-04-16-um-09-38-26.png)
+```java
+Object anObject = yaml.get("Key"); // Default: null
+String aString = yaml.getString("Key"); // Default: ""
+int anInt = yaml.getInt("Key"); // Default: 0
+double aDouble = yaml.getDouble("Key"); // Default: 0.0
+float aFloat = yaml.getFloat("Key"); // Default: 0.0
+long key = yaml.getLong("Key"); // Default: 0.0
+List<String> aStringList = yaml.getStringList("Key");// Default: ArrayList<String>()
+TimeUnit anEnum = yaml.getEnum("Key", TimeUnit.class);//Throws an LightningValidation / IllegalStateException
+```
+
 #### More advanced getters:
-![More advanced operations](https://ibb.co/BrYN708)
+```java
+Optional<String> optionalString = yaml.find("Key", String.class); // If a key is not present an empty optional will be returned
+String getOrDefault = yaml.getOrDefault("Key", "Default-Value");
+yaml.setDefault("Key", "Default-Value");
+String getOrSetDefault = yaml.getOrSetDefault("Key", "Default-Value-To-Be-Set-If-Not-Yet-Present");
+```
 #### IO-Stuff:
-#### Misc-Operations:
+```java
+File file = yaml.getFile();
+String name = yaml.getName();
+yaml.clear();
+```
