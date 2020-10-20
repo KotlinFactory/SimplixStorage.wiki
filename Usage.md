@@ -17,13 +17,23 @@ new FILETYPE-HERE(NAME, PATH, INPUTSTREAM)
 
 ### Usage:
 #### Basic-Operations:
-![Basic operations](
-)
+![Basic operations]
+ ```java
+Yaml yaml = new Yaml("Name", "Path");
+Config config = new Config("Name", "Path"); //Special version of YAML
+Json json = new Json("Name", "Path");
+Toml toml = new Toml("Name", "Path");
+
+ Config configUsingLightningBuilder = LightningBuilder
+      .fromFile("")
+      .addInputStreamFromResource() //Optional
+      .setDataType()
+      .setReloadSettings()
+      .createConfig(); // Building
+```
 #### Getting values out of our file.
 ![Getters](https://i.ibb.co/yFDZ5Sz/Bildschirmfoto-2020-04-16-um-09-38-26.png)
 #### More advanced getters:
 ![More advanced operations](https://ibb.co/BrYN708)
 #### IO-Stuff:
-![](https://www.bilder-upload.eu/upload/974932-1577815549.png)
 #### Misc-Operations:
-![](https://www.bilder-upload.eu/upload/641d0e-1577815612.png)
