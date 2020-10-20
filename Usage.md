@@ -14,7 +14,6 @@ new FILETYPE-HERE(NAME, PATH, INPUTSTREAM)
 ```
 ### Usage:
 ##### Basic-Operations:
-![Basic operations]
  ```java
 Yaml yaml = new Yaml("Name", "Path");
 Config config = new Config("Name", "Path"); //Special version of YAML
