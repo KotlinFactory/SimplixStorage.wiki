@@ -7,8 +7,8 @@ how to use **SimplixStorage** to improve the way you store data.
 
 ### Table of contents:
  - [Project setup](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Project-setup) 
- - [FileTypes](https://github.com/Simplix-Softworks/SimplixStorage/wiki/FileTypes) (Which filetypes are supported. When to use which one?) <br>
- - [Usage](https://github.com/Simplix-Softworks/SimplixStorage/wiki/usage) (Generic usage for all filetypes.) <br>
+ - [Usage](https://github.com/Simplix-Softworks/SimplixStorage/wiki/usage) <br>
+ - [FileTypes](https://github.com/Simplix-Softworks/SimplixStorage/wiki/FileTypes) <br>
  ### Advanced:
  - [Serializable's](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Serializables) <br>
  - [Time-Saver](https://github.com/Simplix-Softworks/SimplixStorage/wiki/Time-Saver) <br>
