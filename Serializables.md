@@ -7,9 +7,28 @@ Examples of this are the Bukkit&Bungeecord-API.
 You can register classes as *serializable* using our *LightningSerializer*.
 After the registration, you can use your serializable's by calling the method
 
+```java
+    LightningSerializer.registerSerializable(new LightningSerializable<TypeHere>() {
+      @Override
+      // The object can for example be a map or a String. 
+      public TypeHere deserialize(@NonNull Object obj) throws ClassCastException {
+        // TODO: Implement this method
+      }
+
+      @Override
+      public TypeHere serialize(@NonNull Object o) throws ClassCastException {
+        // TODO: Implement this method
+      }
+
+      @Override
+      public Class<TypeHere> getClazz() {
+        // TODO: Implement this method
+      }
+    });
+  }
+```
+
 ```Java
 getSerializable(KEY, CLASS)
 ```
 <br>
-
-![](https://i.ibb.co/yFDZ5Sz/Bildschirmfoto-2020-04-16-um-09-38-26.png)
