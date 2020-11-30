@@ -12,17 +12,17 @@ After the registration, you can use your serializable's by calling the method
       @Override
       // The object can for example be a map or a String. 
       public TypeHere deserialize(@NonNull Object obj) throws ClassCastException {
-        // TODO: Implement this method
+        // TODO: Implement this method for your needs
       }
 
       @Override
       public TypeHere serialize(@NonNull Object o) throws ClassCastException {
-        // TODO: Implement this method
+        // TODO: Implement this method for your needs
       }
 
       @Override
       public Class<TypeHere> getClazz() {
-        // TODO: Implement this method
+        // TODO: Implement this method for your needs
       }
     });
   }
