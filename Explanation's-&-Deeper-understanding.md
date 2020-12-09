@@ -7,7 +7,7 @@ DataType.STANDARD uses a bit less RAM for caching the Data, but on the other Han
 <br>This Storage type is best suited for Files that are only read from and not wrote to by the program or when storing Data.
 <br>
 <br>DataType.SORTED on the other hand is internally sorted, which uses a bit mor RAM, but when writing back to the File everything will look the same except for the values that have been changed.
-<br>This Storage type is best suited for Files that are also written to by the program but also neat to keep their internal structure.
+<br>This Storage type is best suited for Files that are also written to by the program but also need to keep their internal structure.
 
 #### ReloadSetting
 <br>ReloadSetting.MANUAL means that the FileData will only be reloaded, when you call the forceReload() method.
