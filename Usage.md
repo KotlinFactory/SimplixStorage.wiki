@@ -20,8 +20,9 @@ Config config = new Config("Name", "Path"); //Special version of YAML
 Json json = new Json("Name", "Path");
 Toml toml = new Toml("Name", "Path");
 
+// Or using the LightningBuilder: 
  Config configUsingLightningBuilder = LightningBuilder
-      .fromFile("")
+      .fromFile(FILE-HERE)
       .addInputStreamFromResource() //Optional
       .setDataType()
       .setReloadSettings()
