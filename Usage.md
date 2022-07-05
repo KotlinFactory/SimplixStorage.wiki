@@ -21,7 +21,7 @@ Json json = new Json("Name", "Path");
 Toml toml = new Toml("Name", "Path");
 
 // Or using the LightningBuilder: 
- Config configUsingLightningBuilder = LightningBuilder
+ Config configUsingBuilder = SimplixBuilder
       .fromFile(FILE-HERE)
       .addInputStreamFromResource() //Optional
       .setDataType()
